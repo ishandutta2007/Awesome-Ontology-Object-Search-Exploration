@@ -70,7 +70,7 @@ The **Ontology Object Search & Graph Exploration** market is estimated at **$8�
 
 ## Open-Source GitHub Projects 💻
 
-| Project | Stars ⭐ | Description |
+| Project | GitHub_Stars ⭐ | Description |
 |---------|-------|-------------|
 | **[Neo4j Browser](https://github.com/neo4j/neo4j-browser)** | [![GitHub Repo stars](https://img.shields.io/github/stars/neo4j/neo4j-browser?style=social&color=white)](https://github.com/neo4j/neo4j-browser/stargazers) | **Free, built-in graph visualization and query tool** for Neo4j—execute Cypher queries and view results as node-relationship graphs or tables. **Style customization**: colors, sizes, labels for nodes and relationships. **Use cases**: development debugging, quick data exploration, simple visual analysis. **Limitations**: limited visualization capabilities (no custom styles beyond basics, no real-time data updates), cannot save or embed in external applications. **Best for**: Neo4j developers wanting a free, immediate way to run Cypher and visualize results without additional tooling. |
 | **[OLS4 (Ontology Lookup Service)](https://github.com/EBISPOT/ols4)** | [![GitHub Repo stars](https://img.shields.io/github/stars/EBISPOT/ols4?style=social&color=white)](https://github.com/EBISPOT/ols4/stargazers) | **Open-source search engine for ontologies** (Apache 2.0) used extensively in bioinformatics and chemistry to annotate biological and biomedical data with ontology terms. **Implements the complete OWL2 specification**—existing web tools like BioPortal and OntoBee do not support the full range of definitions used by today's ontologies. **Internationalization**: multi-language support. **UX enhancements**: links out to external databases; backwards-compatible API supporting OLS3 users. **Production**: replaced OLS3 at EMBL-EBI; freely accessible at ebi.ac.uk/ols4. **Best for**: bioinformatics and biomedical researchers needing ontology search and browsing with full OWL2 compliance. |
@@ -83,7 +83,7 @@ The **Ontology Object Search & Graph Exploration** market is estimated at **$8�
 | **[FalkorDB](https://github.com/FalkorDB/FalkorDB)** | [![GitHub Repo stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=social&color=white)](https://github.com/FalkorDB/FalkorDB/stargazers) | **FalkorDB** (BSD-3) — a low-latency, in-memory graph database with Redis-like architecture. **Features**: Cypher, GraphQL, vector search, multi-graph, replication. **Best for**: real-time graph applications needing sub-millisecond query latency. |
 | **[Memgraph](https://github.com/memgraph/memgraph)** | [![GitHub Repo stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers) | **Memgraph** (BSL-1.0) — an in-memory, ACID-compliant graph database for real-time analytics. **Features**: Cypher, MAGE (graph algorithms), streams, Python/Go/Rust clients. **Best for**: streaming graph analytics and real-time decision making. |
 
-*Table sorted by GitHub stars (descending).* 📈
+*Table sorted by GitHub_Stars (descending).* 📈
 
 ### Additional Strong Open-Source Options
 
